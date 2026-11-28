@@ -1,0 +1,13 @@
+(Intended, subject to change)
+slides-to-planner/
+├── .env.example
+├── requirements.txt
+├── planner/
+│   ├── __init__.py
+│   ├── config.py      # env loading
+│   ├── db.py          # SQLite state
+│   ├── canvas.py      # Canvas API: courses, modules, slide links
+│   ├── gslides.py     # Google Slides text + speaker notes
+│   ├── extract.py     # date candidate detection (LLM hook later)
+│   ├── notion_sync.py # create planner DB, upsert items
+│   └── cli.py         # entry point
