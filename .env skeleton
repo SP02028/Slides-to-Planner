@@ -1,0 +1,7 @@
+//Fill in with your own credentials. 
+CANVAS_BASE_URL=https://YOUR-SCHOOL.instructure.com
+CANVAS_TOKEN=
+GOOGLE_CLIENT_SECRETS=client_secret.json
+NOTION_TOKEN=
+NOTION_PARENT_PAGE_ID=
+DB_PATH=planner.sqlite3
